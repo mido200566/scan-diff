@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!DOCTYPE nmaprun>
+<!-- synthetic -->
+<nmaprun>
+<host><status state="up"/><address addr="192.0.2.10"/><ports><port protocol="tcp" portid="22"><state state="open"/><service name="ssh" product="OpenSSH" version="9.6"/></port><port protocol="tcp" portid="80"><state state="open"/><service name="http" product="nginx" version="1.24"/></port></ports></host>
+</nmaprun>

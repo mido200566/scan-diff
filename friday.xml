@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!DOCTYPE nmaprun>
+<!-- synthetic -->
+<nmaprun>
+<host><status state="up"/><address addr="192.0.2.10"/><ports><port protocol="tcp" portid="22"><state state="open"/><service name="ssh" product="OpenSSH" version="9.8"/></port><port protocol="tcp" portid="3389"><state state="open"/><service name="ms-wbt-server" product="" version=""/></port></ports></host><host><status state="up"/><address addr="192.0.2.55"/><ports><port protocol="tcp" portid="23"><state state="open"/><service name="telnet" product="" version=""/></port></ports></host>
+</nmaprun>
