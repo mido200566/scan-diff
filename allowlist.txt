@@ -1,0 +1,3 @@
+# Ports we expect. Format: address port/protocol ("*" means any host).
+192.0.2.10 8080/tcp   # new test web server (synthetic example)
+* 22/tcp

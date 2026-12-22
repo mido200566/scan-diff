@@ -1,6 +1,12 @@
 <?xml version="1.0"?>
 <!DOCTYPE nmaprun>
 <!-- synthetic -->
-<nmaprun>
-<host><status state="up"/><address addr="192.0.2.10"/><ports><port protocol="tcp" portid="22"><state state="open"/><service name="ssh" product="OpenSSH" version="9.6"/></port><port protocol="tcp" portid="80"><state state="open"/><service name="http" product="nginx" version="1.24"/></port></ports></host>
+<nmaprun args="nmap -sV -p 1-10000 -oX monday.xml 192.0.2.0/24">
+<scaninfo type="syn" protocol="tcp" services="1-10000"/>
+<host><status state="up"/><address addr="192.0.2.10" addrtype="ipv4"/>
+<ports><extraports state="closed"/>
+<port protocol="tcp" portid="22"><state state="open"/><service name="ssh" product="OpenSSH" version="9.6"/></port>
+<port protocol="tcp" portid="80"><state state="open"/><service name="http" product="nginx" version="1.24"/></port>
+<port protocol="tcp" portid="443"><state state="open"/><service name="https" product="" version=""/></port>
+</ports></host>
 </nmaprun>
