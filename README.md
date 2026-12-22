@@ -54,3 +54,9 @@ On the synthetic sample: one changed version, one closed, one filtered, two open
 - nmap ships `ndiff`, which does more. This one is short enough to read and adds risk marks, an allowlist and comparability warnings.
 
 Built with AI assistance.
+
+## Tests
+```
+pip install -r requirements.txt
+python -m pytest
+```
